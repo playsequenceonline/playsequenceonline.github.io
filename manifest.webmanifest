@@ -1,26 +1,21 @@
 {
- "name": "Chipline",
+ "id": "/",
+ "name": "Chipline: Five in a Row Card Game",
  "short_name": "Chipline",
- "description": "Five-in-a-row card board game for 2 to 12 players.",
- "start_url": "/",
+ "description": "Five-in-a-row card board game for 2 to 12 players. Play friends online, the computer, or pass one phone around.",
+ "start_url": "/?source=app",
+ "scope": "/",
  "display": "standalone",
+ "orientation": "any",
  "background_color": "#efe6d6",
  "theme_color": "#efe6d6",
+ "categories": ["games", "entertainment"],
+ "lang": "en",
  "icons": [
-  {
-   "src": "/icon-192.png",
-   "sizes": "192x192",
-   "type": "image/png"
-  },
-  {
-   "src": "/icon-512.png",
-   "sizes": "512x512",
-   "type": "image/png"
-  },
-  {
-   "src": "/icon.svg",
-   "sizes": "any",
-   "type": "image/svg+xml"
-  }
+  {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+  {"src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+  {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
  ]
 }
